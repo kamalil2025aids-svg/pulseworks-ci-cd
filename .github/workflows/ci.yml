@@ -1,4 +1,4 @@
-  name: PulseWorks CI Pipeline
+name: PulseWorks CI Pipeline
 
 on:
   push:
@@ -19,8 +19,7 @@ jobs:
           node-version: '22'
 
       - name: Install dependencies
-        run: npm install --no-save jest@30.5.2
+        run: npm install
 
       - name: Run tests
-        run: npx jest --ci --runInBand
-        
+        run: npm test -- --ci --runInBand
